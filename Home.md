@@ -2,6 +2,11 @@
 
 # API
 
+Basic contracts of functions:
+
+* Functions do not modify their arguments e.g. change their order
+* Invalid input, like empty lists to functions that need 1+ items to work, will cause functions to return `null`.
+
 ### `ss.mean(x)`
 
 Mean of a single-dimensional Array of numbers.
@@ -17,6 +22,10 @@ Sum of a single-dimensional Array of numbers.
 ### `ss.standard_deviation(x)`
 
 [Standard Deviation](http://en.wikipedia.org/wiki/Standard_deviation) of a single-dimensional Array of numbers.
+
+### `ss.median(x)`
+
+[Median](http://en.wikipedia.org/wiki/Median) of a single-dimensional array of numbers.
 
 ### `ss.r_squared(data, function)`
 
