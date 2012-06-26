@@ -2,17 +2,44 @@
 
 # API
 
-* **`ss.mean(x)`**
-* **`ss.sum(x)`**
-* **`ss.variance(x)`**
-* **`ss.standard_deviation(x)`**
+### `ss.mean(x)`
 
-Properties of a single-dimensional Array of numbers.
+Mean of a single-dimensional Array of numbers.
 
-* **`ss.r_squared(data, function)`**
+### `ss.sum(x)`
+
+Sum of a single-dimensional Array of numbers.
+
+### `ss.variance(x)`
+
+[Variance](http://en.wikipedia.org/wiki/Variance) of a single-dimensional Array of numbers.
+
+### `ss.standard_deviation(x)`
+
+[Standard Deviation](http://en.wikipedia.org/wiki/Standard_deviation) of a single-dimensional Array of numbers.
+
+### `ss.r_squared(data, function)`
 
 Find the [r-squared](http://en.wikipedia.org/wiki/Coefficient_of_determination) value of a particular dataset, expressed as a two-dimensional `Array` of numbers, against a `Function`.
 
 ```javascript
 var r_squared = ss.r_squared([[1, 1]], function(x) { return x * 2; });
+```
+
+### `ss.linear_regression()`
+
+Create a new linear regression solver.
+
+#### `linear_regression.data([[1, 1], [2, 2]])`
+
+Set the data of a linear regression. The input is a two-dimensional array of numbers, which are treated as coordinates, like `[[x, y], [x1, y1]]`.
+
+#### `linear_regression.line()`
+
+Get the linear regression line: this returns a function that you can give `x` values and it will return `y` values.
+
+```javascript
+var linear_regression_line = ss.linear_regression()
+    .data([[0, 1], [2, 2], [3, 3]]).line();
+linear_regression_line(5);
 ```
