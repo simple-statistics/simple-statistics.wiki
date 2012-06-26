@@ -1,4 +1,4 @@
-`simple-statistics` is a simple library for doing basic statistics.
+`simple-statistics` is a simple library for doing basic statistics. It's made to be broadly compatible, understandable, and reliable. It doesn't support everything - if you need something more check out the list of [[Other Statistics Libraries]]
 
 # API
 
