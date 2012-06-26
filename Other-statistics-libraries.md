@@ -3,6 +3,7 @@ Other statistics libraries!
 ### Javascript
 
 * [science.js](https://github.com/jasondavies/science.js)
+* [atoll.js](https://github.com/nsfmc/atoll.js)
 * [descriptive_statistics](https://github.com/thirtysixthspan/descriptive_statistics)
 * [jStat](http://www.jstat.org/)
 
