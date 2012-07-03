@@ -10,3 +10,8 @@ Other statistics libraries!
 ### Python
 
 * [SciPy](http://www.scipy.org/)
+
+### Their Own Language
+
+* [Julia Language](http://julialang.org/)
+* [R language](http://www.r-project.org/)
