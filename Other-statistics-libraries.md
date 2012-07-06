@@ -6,6 +6,7 @@ Other statistics libraries!
 * [atoll.js](https://github.com/nsfmc/atoll.js)
 * [descriptive_statistics](https://github.com/thirtysixthspan/descriptive_statistics)
 * [jStat](http://www.jstat.org/)
+* [classifier](https://github.com/harthur/classifier) is a naive bayesian classifier (though specialized for the words-spam case)
 
 ### Python
 
