@@ -10,6 +10,7 @@ Other statistics libraries!
 
 ### Python
 
+* [Pandas](http://pandas.pydata.org/)
 * [SciPy](http://www.scipy.org/)
 
 ### Their Own Language
