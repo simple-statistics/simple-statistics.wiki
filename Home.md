@@ -1,1 +1,1 @@
-[Moved to API.md](https://github.com/tmcw/simple-statistics/blob/master/API.md)
+[Documentation has moved](http://simplestatistics.org/docs/)
